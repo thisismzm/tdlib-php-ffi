@@ -57,3 +57,12 @@ A request can be executed synchronously, only if it is documented with "Can be c
 */
 public function execute(string $request): ?string
 ```
+
+## 💜 Support this project
+
+If this project saves you time or money, consider supporting its development.
+
+**Crypto donations:**
+- Toncoin (TON): `UQCI2hg2r7TV9xFS-4H6uRlySPRkYUlEVQm-BDhlPAAaVpfb`
+
+Thank you for supporting open-source ❤️
