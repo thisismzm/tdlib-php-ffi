@@ -1,9 +1,36 @@
-build
+# Dependencies
+/vendor/
 composer.lock
-vendor
+
+# Build and coverage
+/build/
+coverage.clover
+
+# Tooling caches
+.php-cs-fixer.cache
+.php_cs.cache
+.phpunit.result.cache
+
+# Tooling configs (local overrides)
+.php-cs-fixer.php
 phpcs.xml
 phpunit.xml
 infection.json
-.phpunit.result.cache
-.php_cs.cache
-coverage.clover
+
+# Environment and secrets
+.env
+.env.*
+
+# TDLib runtime data
+*.binlog
+/tdlib/
+*.so
+*.dylib
+*.dll
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

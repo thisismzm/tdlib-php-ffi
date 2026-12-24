@@ -10,11 +10,11 @@ use InvalidArgumentException;
 final class TDLib
 {
     private const TDLIB_HEADER_FILE = <<<'HEADER'
-    int td_create_client_id();
-    void td_send(int client_id, const char *request);
-    const char* td_receive(double timeout);
-    const char* td_execute(const char *request);
-    HEADER;
+        int td_create_client_id();
+        void td_send(int client_id, const char *request);
+        const char* td_receive(double timeout);
+        const char* td_execute(const char *request);
+        HEADER;
 
     private readonly FFI $ffi;
 
