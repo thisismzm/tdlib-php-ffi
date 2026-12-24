@@ -6,7 +6,7 @@ An implementation of Telegram's TDLib in PHP by FFI extension
 ### Create an instance
 ```php
 /**
-* @param string|null $tdlibFilePath A file path/name to `libtdjson.so` library
+* @param string $tdlibFilePath A file path/name to the `libtdjson` shared library
 */
 public function __construct(string $tdlibFilePath)
 ```
@@ -27,7 +27,7 @@ May be called from any thread.
 ```php
 /**
  * @param int $clientId TDLib client id
- * @param string $request $request JSON-serialized request to TDLib.
+ * @param string $request JSON-serialized request to TDLib.
  * 
  * @return void
  */
@@ -39,11 +39,11 @@ Receives incoming updates and request responses.
 Must not be called simultaneously from two different threads.
 ```php
 /**
- * @param int $timeout The maximum number of seconds allowed for this function to wait for new data
+ * @param float $timeout The maximum number of seconds allowed for this function to wait for new data
  * 
  * @return string|null incoming update or request response or may be null if the timeout expires.
  */
-public function receive(int $timeout): ?string
+public function receive(float $timeout): ?string
 ```
 
 ### Synchronously executes a request

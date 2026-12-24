@@ -3,6 +3,10 @@
     "description": "An implementation of Telegram's TDLib in PHP by FFI extension",
     "type": "library",
     "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "ext-ffi": "*"
+    },
     "autoload": {
         "psr-4": {
             "Thisismzm\\TdlibPhpFfi\\": "src/"
@@ -14,5 +18,8 @@
             "email": "mzmoghadam72@gmail.com"
         }
     ],
-    "minimum-stability": "stable"
+    "minimum-stability": "stable",
+    "config": {
+        "sort-packages": true
+    }
 }
